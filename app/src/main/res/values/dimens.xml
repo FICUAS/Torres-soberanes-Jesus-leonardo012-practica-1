@@ -1,0 +1,50 @@
+<resources>
+    <!--  ====================================================================
+             TARJETA PRINCIPAL (Card)
+        =====================================================================  -->
+    <dimen name="padding_card_outer">16dp</dimen>
+    <dimen name="radius_card">16dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+    <!--  ====================================================================
+             HERO / CABECERA (Box con superposición)
+        =====================================================================  -->
+    <dimen name="hero_height">200dp</dimen>
+    <!--  ====================================================================
+             BADGE (elemento superpuesto en Alignment.TopEnd)
+        =====================================================================  -->
+    <dimen name="padding_badge_outer">12dp</dimen>
+    <dimen name="padding_badge_horizontal">10dp</dimen>
+    <dimen name="padding_badge_vertical">4dp</dimen>
+    <dimen name="radius_badge">20dp</dimen>
+    <!--  ====================================================================
+             CATEGORÍA EN HERO (Alignment.BottomStart)
+        =====================================================================  -->
+    <dimen name="padding_category">14dp</dimen>
+    <!--  ====================================================================
+             CUERPO DEL EVENTO (Column)
+        =====================================================================  -->
+    <dimen name="padding_body_horizontal">18dp</dimen>
+    <dimen name="padding_body_top">16dp</dimen>
+    <!--  Espaciadores verticales entre elementos de la Column  -->
+    <dimen name="spacer_category_title">6dp</dimen>
+    <dimen name="spacer_title_organizer">6dp</dimen>
+    <dimen name="spacer_organizer_desc">10dp</dimen>
+    <dimen name="spacer_desc_divider">14dp</dimen>
+    <dimen name="spacer_divider_details">14dp</dimen>
+    <dimen name="spacer_between_details">10dp</dimen>
+    <dimen name="spacer_details_actions">14dp</dimen>
+    <!--  ====================================================================
+             EventDetailItem — Componente reutilizable
+        =====================================================================  -->
+    <dimen name="icon_container_size">36dp</dimen>
+    <dimen name="icon_size">18dp</dimen>
+    <dimen name="radius_icon_container">8dp</dimen>
+    <dimen name="spacer_icon_text">12dp</dimen>
+    <!--  ====================================================================
+             BARRA DE ACCIONES (Row — Arrangement.SpaceBetween)
+        =====================================================================  -->
+    <dimen name="padding_actions_horizontal">18dp</dimen>
+    <dimen name="padding_actions_bottom">18dp</dimen>
+    <dimen name="radius_icon_button">10dp</dimen>
+    <dimen name="padding_btn_register_start">10dp</dimen>
+</resources>

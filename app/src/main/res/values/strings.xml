@@ -1,0 +1,33 @@
+<resources>
+    <!--  ====================================================================
+             NOMBRE DE LA APLICACIÓN
+        =====================================================================  -->
+    <string name="app_name">EventCard</string>
+    <!--  ====================================================================
+             TARJETA DEL EVENTO
+        =====================================================================  -->
+    <!--  Badge de superposición (Box — Alignment.TopEnd)  -->
+    <string name="badge_featured">Destacado</string>
+    <!--  Categoría del evento  -->
+    <string name="label_event_category">Música · Festival</string>
+    <!--  Título del evento  -->
+    <string name="label_event_title">Festival de Música Independiente · Culiacán 2025</string>
+    <!--  Organizador  -->
+    <string name="label_organized_by">Organizado por </string>
+    <string name="label_organizer_name">Cultura Sinaloa A.C.</string>
+    <!--  Descripción del evento  -->
+    <string name="label_event_description"> Una noche de bandas emergentes, arte urbano y gastronomía local en el corazón de la ciudad. Acceso a tres escenarios simultáneos. </string>
+    <!--  EventDetailItem — Fecha  -->
+    <string name="label_event_date">Sábado, 14 de junio de 2025 · 18:00 hrs</string>
+    <!--  EventDetailItem — Ubicación  -->
+    <string name="label_event_location">Plaza de la Cultura · Culiacán, Sinaloa</string>
+    <!--  Imagen de cabecera  -->
+    <string name="event_image_url">https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=800</string>
+    <string name="label_event_image">Imagen principal del evento</string>
+    <!--  ====================================================================
+             BARRA DE ACCIONES (Row — Arrangement.SpaceBetween)
+        =====================================================================  -->
+    <string name="btn_share">Compartir</string>
+    <string name="btn_save">Guardar en favoritos</string>
+    <string name="btn_register">Registrarse</string>
+</resources>
